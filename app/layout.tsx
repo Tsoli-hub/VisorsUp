@@ -92,7 +92,7 @@ export default function RootLayout({
 
           <main className="flex-1">{children}</main>
 
-          <footer className="border-t border-zinc-800 bg-black py-10 text-zinc-400">
+          <footer className="border-t border-zinc-800 bg-black pt-10 pb-28 text-zinc-400">
             <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-4 sm:flex-row">
               <div className="flex items-center gap-3">
                 <Image
